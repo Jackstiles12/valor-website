@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://valor-powersports-equipment.com/sitemap.xml
