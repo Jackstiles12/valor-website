@@ -21,3 +21,15 @@
 .footer-logo img{width:220px;max-width:100%;height:auto;object-fit:contain}
 @media(max-width:950px){.site-logo{width:170px}.hero-content{padding:35px 25px}.home-hero h1{font-size:clamp(32px,4.6vw,48px)}}
 @media(max-width:650px){.nav-shell{min-height:0}.site-logo{width:145px}.site-logo img{height:auto;max-height:68px}.home-hero{grid-template-columns:1fr}.hero-art{grid-column:1;grid-row:1;max-height:none;width:100%;height:auto}.hero-content{grid-column:1;grid-row:2;padding:30px 20px 38px}.home-hero h1{font-size:38px}.category-link{padding:12px;font-size:11px}.filters{padding:10px}.service-grid{gap:15px}.service-panel{padding:20px}.card-price{font-size:20px}.inventory-card .photo-link{padding:4px}}
+
+/* Shared interior showroom pages */
+.site-header .nav-shell nav a{padding:8px 0}.site-header .nav-shell{overflow:visible}.site-header .site-logo img{max-width:100%;object-fit:contain}
+main:not(:has(.home-hero)) section:first-child:not(.dark){background:linear-gradient(180deg,#e8eaeb 0,#f7f7f5 280px)}
+main:not(:has(.home-hero)) h1,main:not(:has(.home-hero)) section> .wrap>h2:first-of-type{font-size:clamp(32px,4.5vw,58px);letter-spacing:-.035em}
+main:not(:has(.home-hero)) .tile{border:1px solid var(--line);border-top:4px solid var(--red);padding:26px;background:white}
+main .dark .tile{background:#25292c;color:white}.dark .notice{color:#ddd}
+.founder-gallery img,.hero-collage img,.division-photo,.gallery-photo,.thumbs img{object-fit:contain!important;object-position:center;background:#e5e7e8}
+.founder-gallery img{border-radius:0!important}.hero-collage img{filter:none}.hero-collage:after{display:none}
+#item-detail{padding-top:24px;display:flow-root}#item-detail h1{font-size:clamp(28px,3.4vw,48px);margin:0 0 12px}#item-detail>p{max-width:850px}#item-detail .item-gallery{background:#fff;border:1px solid var(--line);padding:14px;margin:24px 0}#item-detail .main-photo{display:block;width:100%;height:clamp(240px,58vh,650px);object-fit:contain;background:#e9ebec}#item-detail .item-gallery>div:not(.thumbs){display:flex;align-items:center;justify-content:center;gap:14px;padding:12px}#item-detail .thumbs{display:flex;flex-wrap:wrap;gap:8px}#item-detail .thumbs button{padding:3px;background:#fff;border:1px solid #c9ccce}#item-detail .thumbs img{display:block;width:84px;height:64px}#item-detail>.btn{margin:8px 12px 8px 0}
+#contact a:not(.btn){text-underline-offset:3px}form input,form select,form textarea{border:1px solid #bfc4c7;border-radius:0;padding:13px}form textarea{min-height:120px}form button{min-height:46px}
+@media(max-width:650px){main:not(:has(.home-hero)) .grid:not(#results):not(#sold-results){grid-template-columns:1fr}.founder-gallery{grid-template-columns:1fr 1fr}#item-detail .item-gallery{padding:8px}#item-detail .thumbs img{width:62px;height:48px}.site-header .nav-shell nav a{padding:5px 0}main:not(:has(.home-hero)) .tile{padding:18px}}
