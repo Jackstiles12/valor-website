@@ -1,0 +1,28 @@
+
+/* Preserve Valor's established look; refine the finish only. */
+:root{--finish-red:#b51f31}
+.home-hero{border-bottom:1px solid #ffffff15}
+.home-hero .hero-art{object-fit:contain!important}
+.home-hero .hero-content .eyebrow{letter-spacing:1.8px}
+.home-hero .hero-content p{line-height:1.8}
+.site-header{box-shadow:0 3px 16px #00000012}
+.site-header nav a{transition:color .18s ease}
+.nav-contact{border-radius:3px}
+.btn{border-radius:3px;box-shadow:0 3px 9px #0000000d}
+.btn:hover{box-shadow:0 5px 14px #00000017}
+.category-link{transition:background .18s ease,border-color .18s ease}
+.inventory-card{border-color:#dce0e1;box-shadow:0 3px 12px #15202a06}
+.inventory-card:hover{border-color:#bbc2c5;box-shadow:0 10px 26px #15202a10}
+.inventory-card .photo-link{background:#edf0ee}
+.inventory-card .listing-photo{object-fit:contain!important}
+.card-content{padding:22px}
+.card-bottom{border-top:1px solid #edf0f0}
+.status-badge{border-radius:3px}
+.filters{box-shadow:0 2px 8px #15202a04}
+.filter-field input,.filter-field select{border-radius:3px}
+.sold-collapse>summary{list-style-position:inside}
+.sold-collapse>summary::marker{color:#b51f31}
+.service-panel{box-shadow:0 3px 14px #15202a04}
+.site-footer a{transition:color .18s ease}
+@media(max-width:650px){.card-content{padding:14px}.home-hero .hero-art{max-width:100%;height:auto!important}.home-hero .hero-content p{max-width:360px}.btn{min-height:46px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
