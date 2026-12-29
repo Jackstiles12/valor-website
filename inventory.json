@@ -61,6 +61,9 @@
       "photos/active/1172020582475055/04.jpg",
       "photos/active/1172020582475055/05.jpg",
       "photos/active/1172020582475055/06.jpg"
+    ],
+    "videos": [
+      "videos/1172020582475055.mp4"
     ]
   },
   {
@@ -116,6 +119,9 @@
       "photos/active/1485955772893553/06.jpg",
       "photos/active/1485955772893553/07.jpg",
       "photos/active/1485955772893553/08.jpg"
+    ],
+    "videos": [
+      "videos/1485955772893553.mp4"
     ]
   },
   {
@@ -136,6 +142,9 @@
       "photos/active/4624452834499106/07.jpg",
       "photos/active/4624452834499106/08.jpg",
       "photos/active/4624452834499106/09.jpg"
+    ],
+    "videos": [
+      "videos/4624452834499106.mp4"
     ]
   },
   {
@@ -154,6 +163,9 @@
       "photos/active/1493147792744681/marketplace-20261215/05.jpg",
       "photos/active/1493147792744681/marketplace-20261215/06.jpg",
       "photos/active/1493147792744681/marketplace-20261215/07.jpg"
+    ],
+    "videos": [
+      "videos/1493147792744681.mp4"
     ]
   },
   {
@@ -174,6 +186,9 @@
       "photos/active/1514847160622656/marketplace-20261215/07.jpg",
       "photos/active/1514847160622656/marketplace-20261215/08.jpg",
       "photos/active/1514847160622656/marketplace-20261215/09.jpg"
+    ],
+    "videos": [
+      "videos/1514847160622656.mp4"
     ]
   },
   {
@@ -211,6 +226,9 @@
       "photos/active/4637687626443644/marketplace-20261215/08.jpg",
       "photos/active/4637687626443644/marketplace-20261215/09.jpg",
       "photos/active/4637687626443644/marketplace-20261215/10.jpg"
+    ],
+    "videos": [
+      "videos/4637687626443644.mp4"
     ]
   },
   {
@@ -232,6 +250,9 @@
       "photos/active/2277570852818409/08.jpg",
       "photos/active/2277570852818409/09.jpg",
       "photos/active/2277570852818409/10.jpg"
+    ],
+    "videos": [
+      "videos/2277570852818409.mp4"
     ]
   },
   {
@@ -253,6 +274,9 @@
       "photos/active/1473161977708660/08.jpg",
       "photos/active/1473161977708660/09.jpg",
       "photos/active/1473161977708660/10.jpg"
+    ],
+    "videos": [
+      "videos/1473161977708660.mp4"
     ]
   },
   {
@@ -294,6 +318,9 @@
       "photos/active/988455740690838/07.jpg",
       "photos/active/988455740690838/08.jpg",
       "photos/active/988455740690838/09.jpg"
+    ],
+    "videos": [
+      "videos/988455740690838.mp4"
     ]
   },
   {
@@ -310,7 +337,10 @@
       "photos/active/29267169579572941/audit-20261215/04.jpg",
       "photos/active/29267169579572941/audit-20261215/05.jpg"
     ],
-    "url": "https://www.facebook.com/marketplace/item/29267169579572941"
+    "url": "https://www.facebook.com/marketplace/item/29267169579572941",
+    "videos": [
+      "videos/29267169579572941.mp4"
+    ]
   },
   {
     "name": "Land Pride RTA1274 heavy-duty rotary tiller with a 74-inch (6'2\") working width.",
@@ -329,7 +359,10 @@
       "photos/active/4579375335662224/audit-20261215/07.jpg",
       "photos/active/4579375335662224/audit-20261215/08.jpg"
     ],
-    "url": "https://www.facebook.com/marketplace/item/4579375335662224"
+    "url": "https://www.facebook.com/marketplace/item/4579375335662224",
+    "videos": [
+      "videos/4579375335662224.mp4"
+    ]
   },
   {
     "name": "6FT QUICK ATTACH deep load Bucket – Tractor Quick Attach – 72\"",
